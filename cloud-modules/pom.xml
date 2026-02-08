@@ -4,17 +4,23 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>com.example</groupId>
-        <artifactId>cloud</artifactId>
-        <version>1.0-SNAPSHOT</version>
+        <groupId>com.example.cloud</groupId>
+        <artifactId>free-cloud</artifactId>
+        <version>${revision}</version>
     </parent>
 
     <artifactId>cloud-modules</artifactId>
+     <packaging>pom</packaging>
 
-    <properties>
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    </properties>
+    <description>
+        fs-modules - 业务模块集合，包含各个业务功能模块
+    </description>
+    <modules>
+        <module>cloud-system</module>
+        <module>cloud-file</module>
+        <module>cloud-log</module>
+        <module>cloud-plan</module>
+        <module>cloud-storage</module>
+    </modules>
 
 </project>

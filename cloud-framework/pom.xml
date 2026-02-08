@@ -3,18 +3,29 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+
     <parent>
-        <groupId>com.example</groupId>
-        <artifactId>cloud</artifactId>
-        <version>1.0-SNAPSHOT</version>
+        <groupId>com.example.cloud</groupId>
+        <artifactId>free-cloud</artifactId>
+        <version>${revision}</version>
     </parent>
 
     <artifactId>cloud-framework</artifactId>
+    <packaging>pom</packaging>
 
-    <properties>
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    </properties>
+    <description>
+        cloud-framework - 基础设施模块
+    </description>
+    <modules>
+        <module>cloud-common-core</module>
+        <module>cloud-swagger</module>
+        <module>cloud-orm</module>
+        <module>cloud-preview</module>
+        <module>cloud-notify</module>
+        <module>cloud-redis</module>
+        <module>cloud-security</module>
+        <module>cloud-sse</module>
+    </modules>
+
 
 </project>
